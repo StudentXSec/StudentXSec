@@ -1,38 +1,80 @@
 # StudentX
 
-**Building toward GRC Engineering — cloud security, infrastructure as code, and compliance automation.**
+**Building toward Cloud Security & GRC Engineering — identity and access management (IAM), infrastructure as code, security automation, and compliance by design.**
 
-U.S. Navy veteran developing hands-on technical skills in AWS, Azure, Terraform, Policy as Code, and security control validation.
+U.S. Navy veteran developing hands-on technical capabilities across cloud infrastructure, security engineering, identity and access management, and technical GRC.
 
-This GitHub documents my progression through practical engineering projects, including implementation, testing, evidence collection, and technical documentation.
+My GitHub documents my progression through practical engineering projects, including infrastructure implementation, security control testing, evidence collection, and technical documentation.
 
 ---
 
-### Where I am
+## Featured Projects
+
+### [GRC Engineering Labs](https://github.com/StudentXSec/cgep-labs)
+
+Hands-on cloud security and compliance engineering implementations through the GRC Engineering Club's CGE-P curriculum.
+
+| Project | Cloud Platform | Technical Focus |
+|---|---|---|
+| [Lab 2.3 — Compliant S3 Infrastructure](https://github.com/StudentXSec/cgep-labs/tree/main/terraform/primitives/compliant-s3) | AWS | Encryption, access restrictions, logging, and versioning |
+| [Lab 2.4 — Reusable Compliance Module](https://github.com/StudentXSec/cgep-labs/tree/main/terraform/modules/compliant-gcs-bucket) | Google Cloud | Customer-managed encryption, reusable modules, preventive guardrails, and negative testing |
+
+Both implementations include documented security configurations, NIST SP 800-53 control alignment, and cloud verification evidence.
+
+## Professional Development
 
 | Status | Milestone |
 |---|---|
-| ✅ Done | **CGE-AUD**: Certified GRC Engineer, Auditor Specialty (GRC Engineering Club) |
-| 🔨 Building | **CGE-P** (Practitioner): AWS and Terraform environment, then a capstone using OPA/Rego policy as code |
-| 🔨 Building | **Cyber Range** (Azure): vulnerability management and security operations labs |
-| ⏭️ Next | **CGE-AZ**: Azure compliance as code project |
+| Completed | CGE-AUD: Certified GRC Engineer, Auditor Specialty (GRC Engineering Club) |
+| In Progress | CGE-P: GRC Engineering Practitioner |
+| In Progress | CompTIA Security+ preparation |
+| In Progress | Cyber Range: Azure security operations and vulnerability management |
+| Planned | CGE-AZ: Azure compliance as code project |
 
-### Projects
+## Technical Experience & Learning
 
-First project in progress: CGE-P AWS environment. Link coming as soon as the repo goes public.
+### Hands-on Implementation
 
-<!-- Each repo shows its own status. Nothing listed here is a placeholder.
+- Amazon Web Services (AWS)
+- Google Cloud Platform (GCP)
+- Terraform and infrastructure as code
+- Cloud storage security and encryption
+- Cloud IAM, service identities, and resource-level access controls
+- Git, GitHub, and command-line workflows
+- Security control verification and evidence collection
+- NIST SP 800-53 control mapping
 
-Add a row only when the repo is public and has real work in it -->
+### Currently Developing
 
-<!--| Project | What it does | Status |
-|---|---|---|-->
-<!--| | | |-->
+**Identity & Access Management**
+- Enterprise IAM: Okta, Active Directory, and Microsoft Entra ID
+- Identity lifecycle management and access governance
+- Role-based access control (RBAC) and least privilege
+- Identity federation, single sign-on (SSO), and authentication protocols
 
-### What I'm learning to work with
+**Cloud & Infrastructure Engineering**
+- Linux and networking fundamentals
+- Microsoft Azure
+- Cloud infrastructure administration
+- CI/CD and GitHub Actions
 
-Terraform · AWS · Azure · OPA/Rego · GitHub Actions · NIST 800-53 · 
+**Security & Compliance Engineering**
+- Security operations and log analysis
+- Vulnerability management
+- Python and shell automation
+- Policy as code (OPA/Rego)
+- Automated security control testing
 
-### Contact
+## Areas of Interest
 
-[LinkedIn](https://www.linkedin.com/in/studentxsec) <!--· [X](https://x.com/StudentXSec) -->
+- Cloud Security Engineering
+- Identity & Access Management (IAM)
+- Identity Governance & Administration (IGA)
+- GRC Engineering
+- Compliance as Code
+- Security Automation
+- Secure Infrastructure Architecture
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/studentxsec/)
