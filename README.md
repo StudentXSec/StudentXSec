@@ -70,14 +70,10 @@ Both implementations include documented security configurations, NIST SP 800-53 
 
 ## Areas of Interest
 
-- Cloud & Infrastructure Engineering
-- DevOps & Platform Engineering
-- Infrastructure as Code & Automation
-- Cloud Security & Identity Engineering
-- GRC Engineering & Compliance as Code
+- Cloud Infrastructure & DevOps Engineering
+- Cloud Security, IAM & GRC Engineering
 - Secure Infrastructure Architecture
-- Web3 Infrastructure & Smart Contract Security
-- Post-Quantum Cryptography
+- Web3 Infrastructure & Applied Cryptography
 
 ## Contact
 
