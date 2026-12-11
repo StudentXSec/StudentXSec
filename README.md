@@ -1,16 +1,16 @@
 # StudentX
 
-**Building toward Cloud Security & GRC Engineering — identity and access management (IAM), infrastructure as code, security automation, and compliance by design.**
+**Building secure, reliable, and automated infrastructure.**
 
-U.S. Navy veteran developing hands-on technical capabilities across cloud infrastructure, security engineering, identity and access management, and technical GRC.
+U.S. Navy veteran developing hands-on engineering capabilities across cloud infrastructure, DevOps, infrastructure as code, and security automation.
 
-My GitHub documents my progression through practical engineering projects, including infrastructure implementation, security control testing, evidence collection, and technical documentation.
+My portfolio documents practical engineering implementations, with an emphasis on infrastructure reliability, reusable configurations, security by design, and technical control verification.
 
 ---
 
 ## Featured Projects
 
-### [GRC Engineering Labs](https://github.com/StudentXSec/cgep-labs)
+### [Multi-Cloud Infrastructure & Compliance as Code](https://github.com/StudentXSec/cgep-labs)
 
 Hands-on cloud security and compliance engineering implementations through the GRC Engineering Club's CGE-P curriculum.
 
@@ -21,15 +21,6 @@ Hands-on cloud security and compliance engineering implementations through the G
 
 Both implementations include documented security configurations, NIST SP 800-53 control alignment, and cloud verification evidence.
 
-## Professional Development
-
-| Status | Milestone |
-|---|---|
-| Completed | CGE-AUD: Certified GRC Engineer, Auditor Specialty (GRC Engineering Club) |
-| In Progress | CGE-P: GRC Engineering Practitioner |
-| In Progress | CompTIA Security+ preparation |
-| In Progress | Cyber Range: Azure security operations and vulnerability management |
-| Planned | CGE-AZ: Azure compliance as code project |
 
 ## Technical Experience & Learning
 
@@ -44,19 +35,20 @@ Both implementations include documented security configurations, NIST SP 800-53 
 - Security control verification and evidence collection
 - NIST SP 800-53 control mapping
 
-### Currently Developing
 
-**Identity & Access Management**
-- Enterprise IAM: Okta, Active Directory, and Microsoft Entra ID
-- Identity lifecycle management and access governance
-- Role-based access control (RBAC) and least privilege
-- Identity federation, single sign-on (SSO), and authentication protocols
+### Currently Developing
 
 **Cloud & Infrastructure Engineering**
 - Linux and networking fundamentals
 - Microsoft Azure
 - Cloud infrastructure administration
 - CI/CD and GitHub Actions
+  
+**Identity & Access Management**
+- Enterprise IAM: Okta, Active Directory, and Microsoft Entra ID
+- Identity lifecycle management and access governance
+- Role-based access control (RBAC) and least privilege
+- Identity federation, single sign-on (SSO), and authentication protocols
 
 **Security & Compliance Engineering**
 - Security operations and log analysis
@@ -65,15 +57,27 @@ Both implementations include documented security configurations, NIST SP 800-53 
 - Policy as code (OPA/Rego)
 - Automated security control testing
 
+
+## Professional Development
+
+| Status | Milestone |
+|---|---|
+| Completed | CGE-AUD: Certified GRC Engineer, Auditor Specialty (GRC Engineering Club) |
+| In Progress | CGE-P: GRC Engineering Practitioner |
+| In Progress | CompTIA Security+ preparation |
+| In Progress | Cyber Range: Azure security operations and vulnerability management |
+| Planned | CGE-AZ: Azure compliance as code project |
+
 ## Areas of Interest
 
-- Cloud Security Engineering
-- Identity & Access Management (IAM)
-- Identity Governance & Administration (IGA)
-- GRC Engineering
-- Compliance as Code
-- Security Automation
+- Cloud & Infrastructure Engineering
+- DevOps & Platform Engineering
+- Infrastructure as Code & Automation
+- Cloud Security & Identity Engineering
+- GRC Engineering & Compliance as Code
 - Secure Infrastructure Architecture
+- Web3 Infrastructure & Smart Contract Security
+- Post-Quantum Cryptography
 
 ## Contact
 
