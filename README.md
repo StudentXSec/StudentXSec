@@ -10,7 +10,52 @@ My portfolio documents practical engineering implementations, with an emphasis o
 
 ## Featured Projects
 
-### [Multi-Cloud Infrastructure & Compliance as Code](https://github.com/StudentXSec/cgep-labs)
+### ⚙️ AWS Continuous Control Monitoring
+
+An automated cloud security monitoring system developed
+as part of the GRC Engineering Club's Get Hired series,
+with additional infrastructure engineering and security
+automation implemented for hands-on learning.
+
+**Technology Stack:** AWS | Terraform | Python | Boto3 |
+GitHub Actions | IAM | OIDC | Amazon S3
+
+#### Engineering Highlights
+
+- Provisioned reproducible AWS infrastructure using Terraform.
+- Automated 10 security controls across 18 resource
+  evaluations per assessment.
+- Implemented CI/CD automation with OIDC authentication,
+  short-lived AWS credentials, and restricted IAM permissions.
+- Investigated and resolved workload authentication failures.
+- Demonstrated configuration drift detection, controlled
+  remediation, and recovery validation.
+- Implemented timestamped evidence collection, SHA-256
+  integrity verification, and historical reporting.
+- Configured autonomous daily monitoring using
+  GitHub Actions.
+
+#### Validated Results
+
+| Metric | Result |
+|---|---:|
+| Automated security controls | 10 |
+| Automated tests passing | 225 |
+| Verified manual assessments | 5 |
+| Recorded control evaluations | 90 |
+| Latest verified manual assessment | 100% pass |
+| Controlled failure and recovery | Verified |
+
+**Project Status:** Engineering implementation and initial
+validation complete. A 14-day scheduled monitoring observation
+period is underway.
+
+The full repository remains private pending operational
+validation and final publication checks.
+
+---
+
+### ⚙️ [Multi-Cloud Infrastructure & Compliance as Code](https://github.com/StudentXSec/cgep-labs)
 
 Hands-on cloud security and compliance engineering implementations through the GRC Engineering Club's CGE-P curriculum.
 
