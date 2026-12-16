@@ -11,6 +11,7 @@ My portfolio documents practical engineering implementations, with an emphasis o
 ## Featured Projects
 
 ### ⚙️ AWS Continuous Control Monitoring
+*Implementation complete | 14-Day Operational validation in progress*
 
 An automated cloud security monitoring system developed
 as part of the GRC Engineering Club's Get Hired series,
@@ -66,7 +67,7 @@ Hands-on cloud security and compliance engineering implementations through the G
 
 Both implementations include documented security configurations, NIST SP 800-53 control alignment, and cloud verification evidence.
 
-
+---
 ## Technical Experience & Learning
 
 ### Hands-on Implementation
@@ -103,22 +104,23 @@ Both implementations include documented security configurations, NIST SP 800-53 
 - Automated security control testing
 
 
-## Professional Development
+## Technical Professional Development
 
 | Status | Milestone |
 |---|---|
+| Completed | CGE-Foundations: Certified GRC Engineer, Foundations (GRC Engineering Club) |
 | Completed | CGE-AUD: Certified GRC Engineer, Auditor Specialty (GRC Engineering Club) |
+| In Progress | KodeKloud: System Administrator Learning Path |
 | In Progress | CGE-P: GRC Engineering Practitioner |
-| In Progress | CompTIA Security+ preparation |
-| In Progress | Cyber Range: Azure security operations and vulnerability management |
-| Planned | CGE-AZ: Azure compliance as code project |
+| In Progress | CompTIA Security+ Preparation |
+| In Progress | Cyber Range: Azure Security Operations and Vulnerability Management ||
 
 ## Areas of Interest
 
 - Cloud Infrastructure & DevOps Engineering
 - Cloud Security, IAM & GRC Engineering
+- AI Infrastructure & Inference Engineering
 - Secure Infrastructure Architecture
-- Web3 Infrastructure & Applied Cryptography
 
 ## Contact
 
