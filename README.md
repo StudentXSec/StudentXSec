@@ -18,8 +18,9 @@ as part of the GRC Engineering Club's Get Hired series,
 with additional infrastructure engineering and security
 automation implemented for hands-on learning.
 
-**Technology Stack:** AWS | Terraform | Python | Boto3 |
-GitHub Actions | IAM | OIDC | Amazon S3
+**Cloud Platform & Services:** AWS — S3, IAM, CloudTrail, STS, EC2 (Security Configuration Assessment)
+
+**Engineering Stack:** Terraform | Python | Boto3 | GitHub Actions | OIDC
 
 #### Engineering Highlights
 
