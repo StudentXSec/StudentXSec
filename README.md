@@ -11,49 +11,25 @@ My portfolio documents practical engineering implementations, with an emphasis o
 ## Featured Projects
 
 ### ⚙️ AWS Continuous Control Monitoring
-*Implementation complete | 14-Day Operational validation in progress*
 
-An automated cloud security monitoring system developed
-as part of the GRC Engineering Club's Get Hired series,
-with additional infrastructure engineering and security
-automation implemented for hands-on learning.
+**Status:** Completed | Operationally Validated | Public Release
 
-**Cloud Platform & Services:** AWS — S3, IAM, CloudTrail, STS, EC2 (Security Configuration Assessment)
+Designed and implemented an automated cloud security control monitoring system using infrastructure as code, least-privilege IAM, federated authentication, and verifiable evidence collection.
 
-**Engineering Stack:** Terraform | Python | Boto3 | GitHub Actions | OIDC
+**Technology Stack:** AWS · Terraform · Python · Boto3 · GitHub Actions · OIDC
 
-#### Engineering Highlights
+**Engineering Outcomes**
 
-- Provisioned reproducible AWS infrastructure using Terraform.
-- Automated 10 security controls across 18 resource
-  evaluations per assessment.
-- Implemented CI/CD automation with OIDC authentication,
-  short-lived AWS credentials, and restricted IAM permissions.
-- Investigated and resolved workload authentication failures.
-- Demonstrated configuration drift detection, controlled
-  remediation, and recovery validation.
-- Implemented timestamped evidence collection, SHA-256
-  integrity verification, and historical reporting.
-- Configured autonomous daily monitoring using
-  GitHub Actions.
+- 10 automated cloud security controls
+- 225 passing automated regression tests
+- 20 verified assessments and 360 resource evaluations
+- 99.17% historical control pass rate
+- 100% scheduled assessment pass rate
+- Demonstrated control failure, Terraform remediation, and successful retesting
+- SHA-256 evidence integrity verification
+- Documented security, financial, and operational assurance
 
-#### Validated Results
-
-| Metric | Result |
-|---|---:|
-| Automated security controls | 10 |
-| Automated tests passing | 225 |
-| Verified manual assessments | 5 |
-| Recorded control evaluations | 90 |
-| Latest verified manual assessment | 100% pass |
-| Controlled failure and recovery | Verified |
-
-**Project Status:** Engineering implementation and initial
-validation complete. A 14-day scheduled monitoring observation
-period is underway.
-
-The full repository remains private pending operational
-validation and final publication checks.
+[View Project Repository →](https://github.com/StudentXSec/job-driven-engineering/tree/main/aws-continuous-control-monitoring)
 
 ---
 
